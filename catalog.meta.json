@@ -1,18 +1,18 @@
 {
   "emerging_gems": 70,
   "from_curated_lists": 180,
-  "generated_at": "2026-12-06T10:59:41Z",
+  "generated_at": "2026-12-07T12:13:26Z",
   "kinds": {
-    "design-system": 43,
-    "mcp-server": 92,
+    "design-system": 39,
+    "mcp-server": 95,
     "plugin": 49,
-    "reference": 11,
-    "repository": 82,
+    "reference": 10,
+    "repository": 83,
     "service": 92,
-    "skill": 31
+    "skill": 32
   },
   "observed_gems": 93,
-  "observed_records": 526,
+  "observed_records": 525,
   "previous_records": 400,
   "records": 400,
   "schema_version": 1,
@@ -30,5 +30,5 @@
     "github-search:rising-developer-tools",
     "github-search:rising-mcp-servers"
   ],
-  "with_momentum": 360
+  "with_momentum": 359
 }
