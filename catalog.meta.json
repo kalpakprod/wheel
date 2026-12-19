@@ -1,18 +1,18 @@
 {
   "emerging_gems": 76,
   "from_curated_lists": 180,
-  "generated_at": "2026-12-18T08:55:13Z",
+  "generated_at": "2026-12-19T08:43:03Z",
   "kinds": {
-    "design-system": 47,
-    "mcp-server": 91,
+    "design-system": 44,
+    "mcp-server": 94,
     "plugin": 49,
     "reference": 11,
     "repository": 80,
     "service": 91,
     "skill": 31
   },
-  "observed_gems": 101,
-  "observed_records": 523,
+  "observed_gems": 102,
+  "observed_records": 525,
   "previous_records": 400,
   "records": 400,
   "schema_version": 1,
